@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 8 - Responsivo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 20px; background: #f1f5f9; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { background: #fff; padding: 20px; border-radius: 10px; border: 1px solid #cbd5e1; }
+    @media (max-width: 768px) {
+      .cards { grid-template-columns: 1fr; }
+      body { padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a href="index.html">← Menú</a>
+  <h1>Diseño Responsivo</h1>
+  <div class="cards">
+    <div class="card">Columna 1</div>
+    <div class="card">Columna 2</div>
+    <div class="card">Columna 3</div>
+  </div>
+</body>
+</html>

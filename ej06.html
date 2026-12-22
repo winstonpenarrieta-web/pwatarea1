@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ejercicio 6 - Caja</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 32px; display: grid; gap: 16px; justify-items: center; }
+    .caja { width: 320px; height: 200px; border: 4px solid #1d4ed8; background: #dbeafe; display: grid; place-items: center; text-align: center; border-radius: 12px; padding: 16px; }
+  </style>
+</head>
+<body>
+  <a href="index.html">← Menú</a>
+  <div class="caja" id="caja">Texto centrado en la caja</div>
+  <label>Ajustar ancho: <input type="range" min="220" max="600" value="320" oninput="document.getElementById('caja').style.width = this.value + 'px';" /></label>
+</body>
+</html>

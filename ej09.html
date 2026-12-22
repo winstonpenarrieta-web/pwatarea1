@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ejercicio 9 - Galería</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 24px; }
+    .galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .galeria img { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; cursor: pointer; }
+    dialog { border: none; border-radius: 12px; padding: 16px; max-width: 90vw; }
+    dialog img { max-width: 100%; max-height: 70vh; display: block; }
+  </style>
+</head>
+<body>
+  <a href="index.html">← Menú</a>
+  <h1>Galería de pasatiempos</h1>
+  <div class="galeria">
+    <img src="https://picsum.photos/seed/hobby1/600/400" alt="Pasatiempo 1" onclick="abrir('https://picsum.photos/seed/hobby1/900/600')" />
+    <img src="https://picsum.photos/seed/hobby2/600/400" alt="Pasatiempo 2" onclick="abrir('https://picsum.photos/seed/hobby2/900/600')" />
+    <img src="https://picsum.photos/seed/hobby3/600/400" alt="Pasatiempo 3" onclick="abrir('https://picsum.photos/seed/hobby3/900/600')" />
+  </div>
+  <dialog id="modal">
+    <img id="modalImg" alt="Vista ampliada" />
+    <button onclick="document.getElementById('modal').close()" style="margin-top:10px;">Cerrar</button>
+  </dialog>
+  <script>
+    function abrir(src) {
+      document.getElementById('modalImg').src = src;
+      document.getElementById('modal').showModal();
+    }
+  </script>
+</body>
+</html>

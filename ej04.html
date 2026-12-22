@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ejercicio 4 - Formulario</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 32px; }
+    form { display: grid; gap: 12px; max-width: 380px; }
+    input, button { padding: 10px; }
+  </style>
+</head>
+<body>
+  <a href="index.html">← Menú</a>
+  <h1>Registro básico</h1>
+  <form onsubmit="event.preventDefault(); document.getElementById('msg').textContent = 'Formulario enviado correctamente.';">
+    <input type="text" placeholder="Nombre" required />
+    <input type="email" placeholder="Correo electrónico" required />
+    <input type="number" placeholder="Edad" min="1" max="120" required />
+    <button type="submit">Enviar</button>
+  </form>
+  <p id="msg"></p>
+</body>
+</html>
